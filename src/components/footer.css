@@ -1,0 +1,55 @@
+.footer {
+  background: #1c1c1c;
+  color: #ddd;
+  padding-top: 60px;
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px;
+  padding: 0 60px 40px;
+}
+
+.footer-col h3 {
+  color: #ff4081;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.footer-col h4 {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-col p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #bbb;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.footer-col ul li:hover {
+  color: #ff4081;
+}
+
+.footer-bottom {
+  border-top: 1px solid #333;
+  padding: 18px;
+  text-align: center;
+  font-size: 13px;
+  color: #aaa;
+}
+

@@ -1,0 +1,99 @@
+.register-page {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #ff2d6f, #b81b5c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.register-container {
+  width: 85%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 20px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.25);
+}
+
+/* LEFT SIDE */
+.register-left {
+  flex: 1;
+  padding: 60px;
+  background: linear-gradient(135deg, #ff4b87, #ff2d6f);
+  color: white;
+}
+
+.register-left h1 {
+  font-size: 38px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.register-left p {
+  font-size: 16px;
+  margin-bottom: 25px;
+  opacity: 0.9;
+}
+
+.register-left ul {
+  list-style: none;
+  padding: 0;
+}
+
+.register-left li {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* RIGHT CARD */
+.register-card {
+  flex: 1;
+  padding: 50px;
+}
+
+.register-card h2 {
+  margin-bottom: 25px;
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+}
+
+.register-card input,
+.register-card select {
+  width: 100%;
+  padding: 13px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+.register-card input:focus,
+.register-card select:focus {
+  outline: none;
+  border-color: #ff2d6f;
+}
+
+.register-card button {
+  width: 100%;
+  background: #ff2d6f;
+  color: white;
+  border: none;
+  padding: 14px;
+  font-size: 16px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.register-card button:hover {
+  background: #e61f60;
+}
+.error {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 10px;
+  display: block;
+}

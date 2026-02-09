@@ -1,0 +1,78 @@
+.dashboard {
+  padding: 40px;
+  background: #fff4f7;
+  min-height: 100vh;
+}
+
+.dashboard-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.profile-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid #ff2b6a;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat {
+  padding: 30px;
+  border-radius: 18px;
+  color: white;
+  text-align: center;
+  font-weight: bold;
+}
+
+.pink { background: linear-gradient(45deg,#ff2b6a,#ff5f9e); }
+.purple { background: linear-gradient(45deg,#7b2ff7,#b35cff); }
+.blue { background: linear-gradient(45deg,#1e90ff,#4facfe); }
+.orange { background: linear-gradient(45deg,#ff8c00,#ffb347); }
+
+.section-title {
+  margin: 30px 0 20px;
+}
+
+.actions-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.action-card {
+  background: white;
+  border-radius: 18px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.action-card:hover {
+  transform: translateY(-8px);
+}
+
+.action-card img {
+  width: 60px;
+  margin-bottom: 10px;
+}
+
+.action-card button {
+  margin-top: 12px;
+  padding: 8px 20px;
+  border: none;
+  border-radius: 25px;
+  background: #ff2b6a;
+  color: white;
+  cursor: pointer;
+}
+

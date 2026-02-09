@@ -1,0 +1,101 @@
+.membership-hero {
+  min-height: 100vh;
+  padding: 80px;
+  background: linear-gradient(135deg, #ff2d75, #8b0036);
+  color: white;
+}
+
+.membership-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.membership-header h1 {
+  font-size: 46px;
+  font-weight: 800;
+}
+
+.membership-header span {
+  color: #ffd1e3;
+}
+
+.membership-header p {
+  margin-top: 12px;
+  font-size: 18px;
+  color: #ffe3ee;
+}
+
+.pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 35px;
+}
+
+.price-card {
+  background: white;
+  color: #333;
+  border-radius: 22px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 25px 60px rgba(0,0,0,0.35);
+  position: relative;
+  transition: 0.4s;
+}
+
+.price-card:hover {
+  transform: translateY(-12px);
+}
+
+.price-card h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.price-card h2 {
+  font-size: 42px;
+  color: #ff2d75;
+  margin-bottom: 20px;
+}
+
+.price-card ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+}
+
+.price-card ul li {
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+.price-card button {
+  background: linear-gradient(135deg, #ff2d75, #ff5c8a);
+  border: none;
+  padding: 14px 30px;
+  border-radius: 30px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.price-card button:hover {
+  opacity: 0.9;
+}
+
+/* POPULAR PLAN */
+.popular {
+  transform: scale(1.08);
+  border: 3px solid #ff2d75;
+}
+
+.badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #ff2d75;
+  color: white;
+  padding: 6px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+}
